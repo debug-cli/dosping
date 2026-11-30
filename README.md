@@ -24,7 +24,7 @@ Always use a VPN when unauthorized, watch out for honeypots.
 A terminal-based network stress testing tool. Floods a target with concurrent TCP connections while monitoring connectivity through ICMP ping and TCP port probes in real time. Three-panel split layout. Multi-tab sessions. Built with Python, Textual, and asyncio.
 
 
-📖 **[Full documentation →](https://dosping-docs.vercel.app)**
+📖 **[Full documentation →](https://dosping-docs.vercel.app)** · 🛠 **[Contributing? Read `AGENTS.md` →](AGENTS.md)**
 
 ---
 
